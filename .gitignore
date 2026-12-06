@@ -1,11 +1,3 @@
-# output files
-*.pdf
-
-# archive files
-*.zip
-*.rar
-
-# latex intermediaries
 *.aux
 *.bbl
 *.bcf
@@ -14,4 +6,5 @@
 *.fls
 *.log
 *.out
-*.xml
+*.run.xml
+*.synctex.gz
